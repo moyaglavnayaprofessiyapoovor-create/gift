@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ты такая ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- фоновый грейн / атмосфера, общая для всего сайта -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<main id="app">
+
+  <!-- ============ СЦЕНА 1 ============ -->
+  <section class="scene scene--one" id="scene-1" aria-label="Первая сцена">
+    <div class="words-field" id="words-field" aria-hidden="true"></div>
+
+    <div class="hero-phrase" id="hero-phrase">
+      <h1>ты такая <span class="heart-glyph">♡</span></h1>
+    </div>
+
+    <button class="heart-gate" id="heart-gate" aria-label="Перейти дальше" type="button">
+      <svg class="heart-gate__svg" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+        <path class="heart-gate__path" d="M50 82
+          C 18 60, 4 40, 4 24
+          C 4 8, 18 -2, 34 4
+          C 42 7, 47 13, 50 20
+          C 53 13, 58 7, 66 4
+          C 82 -2, 96 8, 96 24
+          C 96 40, 82 60, 50 82 Z"/>
+      </svg>
+    </button>
+    <p class="gate-label" id="gate-label">тебе сюда</p>
+  </section>
+
+  <!-- ============ СЦЕНА 2 ============ -->
+  <section class="scene scene--two" id="scene-2" aria-label="Вторая сцена">
+    <div class="poem-scene">
+
+      <div class="poem-header">
+        <h2 class="poem-title">«Заметался пожар голубой…»</h2>
+        <p class="poem-author">Сергей Есенин</p>
+      </div>
+
+      <div class="poem-scene__body">
+        <div class="poem-lines" id="poem-lines" aria-live="polite"></div>
+
+        <div class="vinyl-wrap">
+          <button class="vinyl" id="vinyl" type="button" aria-label="Воспроизвести стихотворение">
+            <div class="vinyl__disc" id="vinyl-disc">
+              <img src="assets/vinyl.png" alt="" class="vinyl__img" id="vinyl-img">
+              <div class="vinyl__fallback" id="vinyl-fallback" aria-hidden="true">
+                <div class="vinyl__grooves"></div>
+                <div class="vinyl__label"></div>
+              </div>
+              <div class="vinyl__hole"></div>
+            </div>
+            <div class="vinyl__shine"></div>
+          </button>
+          <div class="vinyl__indicator" id="vinyl-indicator" aria-hidden="true">
+            <span class="indicator-icon indicator-icon--play" id="icon-play"></span>
+            <span class="indicator-icon indicator-icon--pause" id="icon-pause"></span>
+          </div>
+        </div>
+      </div>
+
+      <button class="continue-btn" id="continue-btn" type="button" aria-label="Продолжить">
+        <span>дальше</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ СЦЕНА 3 ============ -->
+  <section class="scene scene--three" id="scene-3" aria-label="Финальная сцена">
+    <div class="finale">
+      <p class="finale-line" id="finale-1">Мне дико стыдно перед самим собой за эту дурацкую ситуацию. Я честно не понимаю, что делать, потому что если бы я хоть в чём-то был виноват или сделал то, о чём ты думаешь, я бы от стыда вообще не смог тебе написать — я бы сам исчез, я бы так просто не смог.</p>
+      <p class="finale-line" id="finale-2">Я не хочу оправдываться и что-то доказывать, знаю, что слова сейчас ничего не значат. Мне просто бесконечно больно от мысли, что ты видишь во мне кого-то другого.</p>
+      <p class="finale-line" id="finale-3">Я не прошу вернуть то, что надломилось, но мне очень хочется однажды просто увидеться и посмотреть тебе в глаза. Без криков и споров — просто чтобы ты понял, кто я на самом деле.</p>
+      <p class="finale-line finale-line--closing" id="finale-4">Я рядом, если решишься.</p>
+    </div>
+    <div class="finale-particles" id="finale-particles" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
